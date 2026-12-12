@@ -176,7 +176,7 @@ The results show that the wheel center moves vertically and laterally as the sus
 
 I selected the double-wishbone suspension and decided to focus on wheel motion and alignment during compression and rebound. I chose the two points of interest and developed the project approach with guidance from Claude and ChatGPT, asking for an outlined plan for the modeling, calculations, and simulation. I directed the CAD modeling process.
 
-I used AI to help identify and understand the relevant Dynamics equations, including the relationships between position, velocity, and acceleration. I specified which quantities to analyze and asked Claude to generate the Python code for the calculations, graphs, and animation. I also requested checks for my hand calculations and analysis.
+I used AI to help identify and understand the relevant Dynamics equations, including the relationships between position, velocity, and acceleration. I specified which quantities to analyze and asked Claude to generate the Python code for the calculations, graphs, and animatioN. I also requested checks for my hand calculations and analysis. Lastly, I was able to use AI to transfer parts of my project into GitHub.
 
 ---
 
