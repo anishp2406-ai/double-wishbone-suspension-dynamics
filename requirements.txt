@@ -1,0 +1,9 @@
+# tested with Python 3.13
+numpy>=2.0
+matplotlib>=3.8
+sympy>=1.12          # symbolic derivation check
+cadquery>=2.4        # parametric CAD -> STEP/STL (cad/build_cad.py, CAD read-back check)
+pyvista>=0.43        # 3D renders and animation (needs OpenGL; headless Linux: xvfb-run)
+pillow>=10
+pytest>=7
+# external: ffmpeg (MP4/GIF encoding)

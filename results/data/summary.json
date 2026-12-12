@@ -1,0 +1,220 @@
+{
+  "design": {
+    "hardpoints_mm": {
+      "A": [
+        340.0,
+        190.0
+      ],
+      "B": [
+        450.0,
+        450.0
+      ],
+      "C": [
+        740.0,
+        160.0
+      ],
+      "D": [
+        695.0,
+        480.0
+      ],
+      "W": [
+        780.0,
+        330.0
+      ]
+    },
+    "link_lengths_mm": {
+      "L1_AB_chassis": 282.3118842698621,
+      "L2_AC_LCA": 401.1234224026316,
+      "L3_CD_upright": 323.1485726411305,
+      "L4_BD_UCA": 246.82990094394967,
+      "CW_on_upright": 174.64249196572982,
+      "DW_on_upright": 172.40939649566667
+    },
+    "static_angles_deg": {
+      "theta2_LCA": -4.289153328819018,
+      "theta3_upright_CD": 98.00472885729286,
+      "theta4_UCA": 6.9810574068297955,
+      "beta_CW_rel_CD": -21.245248772480057
+    },
+    "UCA_to_LCA_length_ratio": 0.6153465172028566,
+    "kingpin_inclination_deg": 8.004728857292855,
+    "scrub_radius_mm": 17.5,
+    "static_instant_centre_yz_mm": [
+      -908.5788113695089,
+      283.64341085271315
+    ],
+    "front_view_swing_arm_length_mm": 1689.215005724089,
+    "tyre_radius_mm": 330.0,
+    "track_width_mm": 1560.0,
+    "static_camber_deg": 0.0,
+    "input": {
+      "type": "s(t) = S_AMP sin(2 pi f t)",
+      "S_AMP_mm": 75.0,
+      "f_Hz": 1.0,
+      "T_end_s": 1.0,
+      "N_steps": 401
+    }
+  },
+  "extrema_over_one_cycle": [
+    {
+      "quantity": "wheel travel s",
+      "unit": "mm",
+      "max": 75.0,
+      "t_at_max_s": 0.25,
+      "min": -75.0,
+      "t_at_min_s": 0.75
+    },
+    {
+      "quantity": "camber",
+      "unit": "deg",
+      "max": 1.905554238027558,
+      "t_at_max_s": 0.75,
+      "min": -3.2580264696201393,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "W lateral position y_W",
+      "unit": "mm",
+      "max": 780.1206535942429,
+      "t_at_max_s": 0.52,
+      "min": 769.0856264094457,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "W vertical position z_W",
+      "unit": "mm",
+      "max": 405.0,
+      "t_at_max_s": 0.25,
+      "min": 254.99999999999997,
+      "t_at_min_s": 0.75
+    },
+    {
+      "quantity": "D lateral position y_D",
+      "unit": "mm",
+      "max": 696.829377359886,
+      "t_at_max_s": 0.5675,
+      "min": 675.6981128114695,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "D vertical position z_D",
+      "unit": "mm",
+      "max": 549.9267825627403,
+      "t_at_max_s": 0.25,
+      "min": 407.74347507629557,
+      "t_at_min_s": 0.75
+    },
+    {
+      "quantity": "|v_W|",
+      "unit": "mm/s",
+      "max": 471.41644351314386,
+      "t_at_max_s": 0.0,
+      "min": 2.9865962549633343e-14,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "|v_D|",
+      "unit": "mm/s",
+      "max": 450.86008657757344,
+      "t_at_max_s": 0.0,
+      "min": 2.87764579837269e-14,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "|a_W|",
+      "unit": "mm/s^2",
+      "max": 3064.6122164739018,
+      "t_at_max_s": 0.25,
+      "min": 690.1358947605935,
+      "t_at_min_s": 0.0025
+    },
+    {
+      "quantity": "|a_D|",
+      "unit": "mm/s^2",
+      "max": 2952.8157526220457,
+      "t_at_max_s": 0.25,
+      "min": 823.627530800915,
+      "t_at_min_s": 0.0
+    },
+    {
+      "quantity": "v_W,y (lateral)",
+      "unit": "mm/s",
+      "max": 64.8976298939273,
+      "t_at_max_s": 0.38,
+      "min": -64.89762989392732,
+      "t_at_min_s": 0.12
+    },
+    {
+      "quantity": "v_D,y (lateral)",
+      "unit": "mm/s",
+      "max": 107.39463258733093,
+      "t_at_max_s": 0.395,
+      "min": -107.3946325873309,
+      "t_at_min_s": 0.105
+    },
+    {
+      "quantity": "omega3 upright",
+      "unit": "rad/s",
+      "max": 0.3107175757072227,
+      "t_at_max_s": 0.065,
+      "min": -0.3107175757072227,
+      "t_at_min_s": 0.435
+    },
+    {
+      "quantity": "alpha3 upright",
+      "unit": "rad/s^2",
+      "max": 1.3097617779295063,
+      "t_at_max_s": 0.585,
+      "min": -2.7933526955396917,
+      "t_at_min_s": 0.25
+    },
+    {
+      "quantity": "omega2 LCA",
+      "unit": "rad/s",
+      "max": 1.1504441590417909,
+      "t_at_max_s": 0.9975,
+      "min": -1.1504441590417909,
+      "t_at_min_s": 0.5025000000000001
+    },
+    {
+      "quantity": "omega4 UCA",
+      "unit": "rad/s",
+      "max": 1.826602388338498,
+      "t_at_max_s": 0.0,
+      "min": -1.826602388338498,
+      "t_at_min_s": 0.5
+    },
+    {
+      "quantity": "theta2 LCA",
+      "unit": "deg",
+      "max": 6.154080947856943,
+      "t_at_max_s": 0.25,
+      "min": -14.964146626778561,
+      "t_at_min_s": 0.75
+    },
+    {
+      "quantity": "theta4 UCA",
+      "unit": "deg",
+      "max": 23.88114311241857,
+      "t_at_max_s": 0.25,
+      "min": -9.857419240623855,
+      "t_at_min_s": 0.75
+    }
+  ],
+  "kinematic_curve_highlights": {
+    "camber_at_full_bump_+75mm_deg": -3.2580264696201393,
+    "camber_at_full_rebound_-75mm_deg": 1.9055542380275454,
+    "camber_gain_at_design_deg_per_mm": -0.03393136235472066,
+    "camber_gain_at_design_deg_per_25mm": -0.8482840588680165,
+    "W_lateral_change_at_+75mm_mm": -10.914373590554305,
+    "W_lateral_change_at_-75mm_mm": -6.848906423119047
+  },
+  "solver": {
+    "max_newton_iterations": 3,
+    "max_newton_residual_mm": 1.1368683772161603e-13,
+    "cond_J_range": [
+      3.513207294116507,
+      3.735401329311926
+    ]
+  }
+}

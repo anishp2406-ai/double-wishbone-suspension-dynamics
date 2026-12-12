@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/animation/frames/
+results/animation/preview_frame_*.png
+dist/
+# generated when the scripts run, but not part of the report
+results/animation/still_*.png
+results/verification/verification_report.json
+results/verification/fig09_verification.png
+cad/renders/*
+!cad/renders/rear_iso_inboard.png
+!cad/renders/solidworks_import.png

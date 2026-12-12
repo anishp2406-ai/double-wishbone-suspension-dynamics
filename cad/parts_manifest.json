@@ -1,0 +1,177 @@
+{
+  "units": "mm",
+  "frame": "global/chassis frame {G}, ISO 8855 (x fwd, y left=outboard, z up)",
+  "pose": "static design position (s = 0)",
+  "parts": {
+    "chassis": {
+      "body": "ground",
+      "color_rgb": [
+        0.42,
+        0.44,
+        0.47
+      ],
+      "volume_mm3": 13637541.2,
+      "bbox_mm": [
+        -230.0,
+        230.0,
+        140.0,
+        570.0,
+        150.0,
+        760.0
+      ]
+    },
+    "lower_control_arm": {
+      "body": "LCA",
+      "color_rgb": [
+        0.16,
+        0.36,
+        0.62
+      ],
+      "volume_mm3": 801538.1,
+      "bbox_mm": [
+        -200.02,
+        200.03,
+        314.98,
+        767.04,
+        139.96,
+        215.02
+      ]
+    },
+    "upper_control_arm": {
+      "body": "UCA",
+      "color_rgb": [
+        0.16,
+        0.36,
+        0.62
+      ],
+      "volume_mm3": 403650.5,
+      "bbox_mm": [
+        -175.02,
+        175.02,
+        427.98,
+        720.03,
+        427.98,
+        500.03
+      ]
+    },
+    "upright": {
+      "body": "upright",
+      "color_rgb": [
+        0.78,
+        0.79,
+        0.81
+      ],
+      "volume_mm3": 853527.7,
+      "bbox_mm": [
+        -58.03,
+        58.03,
+        674.98,
+        772.03,
+        143.95,
+        495.05
+      ]
+    },
+    "hub_brake_disc": {
+      "body": "upright",
+      "color_rgb": [
+        0.55,
+        0.56,
+        0.58
+      ],
+      "volume_mm3": 2633967.8,
+      "bbox_mm": [
+        -160.11,
+        160.11,
+        699.98,
+        857.0,
+        169.89,
+        490.11
+      ]
+    },
+    "wheel_rim": {
+      "body": "upright",
+      "color_rgb": [
+        0.24,
+        0.25,
+        0.27
+      ],
+      "volume_mm3": 5063593.9,
+      "bbox_mm": [
+        -240.17,
+        240.17,
+        678.23,
+        881.77,
+        89.83,
+        570.17
+      ]
+    },
+    "tyre": {
+      "body": "upright",
+      "color_rgb": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "volume_mm3": 37799079.4,
+      "bbox_mm": [
+        -330.26,
+        330.26,
+        667.24,
+        892.76,
+        -0.26,
+        660.26
+      ]
+    },
+    "coilover_static": {
+      "body": "visual_only (regenerated per frame)",
+      "color_rgb": [
+        0.9,
+        0.68,
+        0.1
+      ],
+      "volume_mm3": 958240.4,
+      "bbox_mm": [
+        -52.04,
+        52.04,
+        440.59,
+        663.86,
+        177.49,
+        714.02
+      ]
+    },
+    "shaker_pad": {
+      "body": "rig_pad (moves with input)",
+      "color_rgb": [
+        0.33,
+        0.47,
+        0.42
+      ],
+      "volume_mm3": 3706272.5,
+      "bbox_mm": [
+        -170.0,
+        170.0,
+        670.0,
+        890.0,
+        -330.02,
+        0.0
+      ]
+    },
+    "rig_base": {
+      "body": "ground",
+      "color_rgb": [
+        0.33,
+        0.35,
+        0.37
+      ],
+      "volume_mm3": 10355851.1,
+      "bbox_mm": [
+        -260.0,
+        260.0,
+        520.0,
+        1040.0,
+        -590.0,
+        -249.97
+      ]
+    }
+  }
+}
